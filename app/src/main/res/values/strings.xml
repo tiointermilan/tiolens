@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TioLens Pro</string>
+    <string name="permission_title">Izin Kamera &amp; Mikrofon Diperlukan</string>
+    <string name="permission_subtitle">TioLens Pro memerlukan akses kamera dan mikrofon untuk mengambil foto HDR+, Live Photo, dan video 60fps tanpa jeda.</string>
+    <string name="grant_permission">Berikan Izin</string>
+</resources>
