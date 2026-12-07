@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Cincin luar lensa titanium -->
+    <path
+        android:fillColor="#1A1F2B"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z" />
+
+    <!-- Aksen cincin cyan optik -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,25 A29,29 0 1,1 53.99,25 Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#00E5FF" />
+
+    <!-- Bodi optik kaca gelap -->
+    <path
+        android:fillColor="#0B0E14"
+        android:pathData="M54,29 A25,25 0 1,1 53.99,29 Z" />
+
+    <!-- Segi enam diafragma rana (Hexagonal Aperture) -->
+    <path
+        android:fillColor="#162238"
+        android:pathData="M54,35 L70.45,44.5 L70.45,63.5 L54,73 L37.55,63.5 L37.55,44.5 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#7C4DFF" />
+
+    <!-- Lubang bukaan lensa inti -->
+    <path
+        android:fillColor="#05070B"
+        android:pathData="M54,43 A11,11 0 1,1 53.99,43 Z"
+        android:strokeWidth="1.4"
+        android:strokeColor="#FFD166" />
+
+    <!-- Refleksi cahaya lensa (glass flare) -->
+    <path
+        android:fillColor="#88FFFFFF"
+        android:pathData="M44,39 A5,5 0 1,1 43.99,39 Z" />
+    <path
+        android:fillColor="#5500E5FF"
+        android:pathData="M62,62 A2.6,2.6 0 1,1 61.99,62 Z" />
+</vector>
