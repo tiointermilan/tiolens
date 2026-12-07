@@ -25,10 +25,11 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import com.tiolens.pro.model.FocusState
+import kotlin.math.abs
 import kotlin.math.roundToInt
 
 @Composable
-func FocusOverlay(
+fun FocusOverlay(
     focusState: FocusState,
     screenWidthPx: Float,
     screenHeightPx: Float,
